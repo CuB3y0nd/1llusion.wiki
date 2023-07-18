@@ -1,3 +1,13 @@
+## Table of Contents
+
+  * [How to create a mapping](https://github.com/CuB3y0nd/1llusion/wiki/Keyboard-Mappings#how-to-create-a-mapping)
+  * [User](https://github.com/CuB3y0nd/1llusion/wiki/Keyboard-Mappings#user)
+  * [BSPWM](https://github.com/CuB3y0nd/1llusion/wiki/Keyboard-Mappings#bspwm)
+  * [Preselect](https://github.com/CuB3y0nd/1llusion/wiki/Keyboard-Mappings#preselect)
+  * [Move/Resize](https://github.com/CuB3y0nd/1llusion/wiki/Keyboard-Mappings#moveresize)
+  * [Media](https://github.com/CuB3y0nd/1llusion/wiki/Keyboard-Mappings#media)
+  * [Manage Brightness](https://github.com/CuB3y0nd/1llusion/wiki/Keyboard-Mappings#manage-brightness)
+
 ## How to create a mapping
 
 1. Follow the installation guide to set up `1llusion`

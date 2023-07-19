@@ -33,6 +33,14 @@ More information about how to set [sxhkdrc](https://wiki.archlinux.org/title/Sxh
 
 `alt + @space`
 
+### Get Updates
+
+`alt + u`
+
+### Check Updates
+
+`ctrl + alt + u`
+
 ### Random Wallpaper
 
 `super + shift + w`

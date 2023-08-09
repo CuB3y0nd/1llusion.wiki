@@ -60,15 +60,15 @@ the 3 files.
 
 - `~/.config/mpd/mpd.conf`
 
-**music_directory `~/Music`**
+**music_directory = ~/Music**
 
 - `~/.config/ncmpcpp/config`
 
-**mpd_music_dir = `~/Music`**
+**mpd_music_dir = ~/Music**
 
 - `~/.config/bspwm/scripts/MediaControl`
 
-**mpddir = `~/Music`**
+**mpddir = ~/Music**
 
 **Note If your mp3 file does not have the complete or correct metadata,
 it may not have a cover image, so a fallback image will be displayed.

@@ -24,7 +24,7 @@ In November 14 2022, the new picom release make **experimental-backends** as
 default and add the **legacy-backends** option.
 
 For that reason in my bspwmrc configuration file I added the following code
-starting at line 70:
+starting at line 76:
 
 ```
 # Launch picom // If you have old hardware or encounter problems

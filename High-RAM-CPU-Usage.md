@@ -1,5 +1,3 @@
-## High RAM CPU usage
-
 The most likely cause for this behavior is the picom configuration.
 We all have different hardware, different graphics drivers, etc etc.
 

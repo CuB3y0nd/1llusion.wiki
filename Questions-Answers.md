@@ -1,4 +1,4 @@
-### How can I disable the ASCII art that appears when opening a terminal?
+### How can I disable the ASCII Art that appears when opening a terminal?
 
 Open the .zshrc file located in your HOME and delete the last line, which would be this `$HOME/.local/bin/colorscript -r`
 
